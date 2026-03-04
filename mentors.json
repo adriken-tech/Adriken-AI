@@ -1,0 +1,42 @@
+[
+  {
+    "id": "james-mwangi",
+    "name": "James Mwangi",
+    "field": "Real Estate",
+    "experience": "10+ yrs property management & rentals in Nairobi",
+    "availability": "Evenings (6pm–9pm)",
+    "price_ksh": 1500,
+    "whatsapp_number": "254700000001",
+    "tags": ["real estate", "rentals", "property"]
+  },
+  {
+    "id": "aisha-hassan",
+    "name": "Aisha Hassan",
+    "field": "Importation & Wholesale",
+    "experience": "China sourcing + container shipping + distribution",
+    "availability": "Weekends (Sat–Sun)",
+    "price_ksh": 1200,
+    "whatsapp_number": "254700000002",
+    "tags": ["import", "china", "logistics"]
+  },
+  {
+    "id": "peter-kariuki",
+    "name": "Peter Kariuki",
+    "field": "Food Business",
+    "experience": "Started 2 quick-service food spots",
+    "availability": "Mon–Thu (7pm–9pm)",
+    "price_ksh": 1000,
+    "whatsapp_number": "254700000003",
+    "tags": ["restaurant", "food", "pricing"]
+  },
+  {
+    "id": "faith-wanjiru",
+    "name": "Faith Wanjiru",
+    "field": "E-commerce",
+    "experience": "Instagram/TikTok selling + supplier strategy",
+    "availability": "Weekdays (5pm–8pm)",
+    "price_ksh": 900,
+    "whatsapp_number": "254700000004",
+    "tags": ["ecommerce", "instagram", "tiktok"]
+  }
+]
