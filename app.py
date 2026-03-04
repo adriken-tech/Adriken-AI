@@ -486,7 +486,9 @@ if prompt:
     if not is_up:
         render_message(
             "assistant",
-            "🚫 Ollama isn’t reachable on <span class='kbd'>localhost:11434</span>. Start Ollama, then refresh.",
+            "Adriken AI runs with a **local AI engine**.\n\n"
+            "To enable AI responses install and run **Ollama** on your computer.\n\n"
+            "👉 https://ollama.com",
         )
         st.stop()
 
